@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/Reaven010/my_leet_record/tree/master/0242-valid-anagram) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Reaven010/my_leet_record/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/Reaven010/my_leet_record/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Reaven010/my_leet_record/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/Reaven010/my_leet_record/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
@@ -24,12 +25,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/Reaven010/my_leet_record/tree/master/0242-valid-anagram) |
 | [0940-distinct-subsequences-ii](https://github.com/Reaven010/my_leet_record/tree/master/0940-distinct-subsequences-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/Reaven010/my_leet_record/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Reaven010/my_leet_record/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Reaven010/my_leet_record/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/Reaven010/my_leet_record/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -40,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0992-subarrays-with-k-different-integers](https://github.com/Reaven010/my_leet_record/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [0994-rotting-oranges](https://github.com/Reaven010/my_leet_record/tree/master/0994-rotting-oranges) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Reaven010/my_leet_record/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Reaven010/my_leet_record/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/Reaven010/my_leet_record/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/Reaven010/my_leet_record/tree/master/3903-smallest-stable-index-i) |
