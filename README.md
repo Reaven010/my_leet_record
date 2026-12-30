@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0146-lru-cache](https://github.com/Reaven010/my_leet_record/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/Reaven010/my_leet_record/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Reaven010/my_leet_record/tree/master/0242-valid-anagram) |
+| [0645-set-mismatch](https://github.com/Reaven010/my_leet_record/tree/main/0645-set-mismatch/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/Reaven010/my_leet_record/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/Reaven010/my_leet_record/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Reaven010/my_leet_record/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Reaven010/my_leet_record/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Reaven010/my_leet_record/tree/master/0238-product-of-array-except-self) |
+| [0645-set-mismatch](https://github.com/Reaven010/my_leet_record/tree/main/0645-set-mismatch/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/Reaven010/my_leet_record/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [0994-rotting-oranges](https://github.com/Reaven010/my_leet_record/tree/master/0994-rotting-oranges) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Reaven010/my_leet_record/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -66,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0217-contains-duplicate](https://github.com/Reaven010/my_leet_record/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Reaven010/my_leet_record/tree/master/0242-valid-anagram) |
+| [0645-set-mismatch](https://github.com/Reaven010/my_leet_record/tree/main/0645-set-mismatch/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Reaven010/my_leet_record/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3842-toggle-light-bulbs](https://github.com/Reaven010/my_leet_record/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Prefix Sum
@@ -162,5 +165,9 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Reaven010/my_leet_record/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Reaven010/my_leet_record/tree/main/3894-traffic-signal-color/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0645-set-mismatch](https://github.com/Reaven010/my_leet_record/tree/main/0645-set-mismatch/) | Easy |
 <!---LeetCode Topics End-->
 
