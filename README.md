@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0645-set-mismatch](https://github.com/Reaven010/my_leet_record/tree/main/0645-set-mismatch/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/Reaven010/my_leet_record/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/Reaven010/my_leet_record/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Reaven010/my_leet_record/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Reaven010/my_leet_record/tree/master/3483-unique-3-digit-even-numbers) |
 | [3842-toggle-light-bulbs](https://github.com/Reaven010/my_leet_record/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -26,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/Reaven010/my_leet_record/tree/master/0242-valid-anagram) |
 | [0940-distinct-subsequences-ii](https://github.com/Reaven010/my_leet_record/tree/master/0940-distinct-subsequences-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/Reaven010/my_leet_record/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Reaven010/my_leet_record/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Reaven010/my_leet_record/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Reaven010/my_leet_record/tree/main/3894-traffic-signal-color/) | Easy |
 ## Counting
